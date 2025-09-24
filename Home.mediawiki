@@ -1,0 +1,15 @@
+  In emergencies, every second counts. Whether it is a fall, sudden chest pain, or an unexpected fever, most people lack the confidence and knowledge to act immediately. Traditional healthcare apps are fragmented, either providing SOS alerts without guidance, static information without context, or symptom checkers without deeper insights.
+
+Medora+ bridges this critical gap. It transforms a smartphone into a personal AI-powered medical guardian—detecting falls, guiding CPR with AR-based animations, simplifying medical reports, and providing voice-enabled real-time advice. Unlike standalone apps, Medora+ integrates emergency detection, medical literacy, and holistic healthcare guidance into a single system.
+
+Domain:
+
+HealthTech – Delivering immediate medical guidance.
+
+AI & ML – Fall detection, report analysis, triage support.
+
+Mobile Development – Cross-platform Flutter app.
+
+IoT & Sensors – Device sensors for fall/emergency detection.
+
+Public Health Education – Simplified health literacy.
